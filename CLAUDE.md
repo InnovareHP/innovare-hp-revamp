@@ -78,8 +78,7 @@ app/
 │   ├── auth/[...all]/   # better-auth catch-all route
 │   ├── contact/         # Contact form submission
 │   ├── posts/           # LinkedIn posts integration
-│   ├── cron/            # Scheduled jobs (LinkedIn sync)
-│   └── seo/             # SEO dashboard API endpoints
+│   └── cron/            # Scheduled jobs (LinkedIn sync)
 └── layout.tsx           # Root layout with metadata
 
 components/

@@ -1,9 +1,6 @@
-import SeoDashboardPage from "@/components/SeoDashboardPage/SeoDashboardPage";
-import { requireAdmin } from "@/lib/auth-utils";
+import { redirect } from "next/navigation";
 
-const page = async () => {
-  await requireAdmin();
-  return <SeoDashboardPage />;
-};
+// SEO dashboard removed; keep the old URL working.
+const page = () => redirect("/admin/dashboard/contact");
 
 export default page;

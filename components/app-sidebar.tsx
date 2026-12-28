@@ -3,7 +3,6 @@
 import {
   Calendar,
   Home,
-  LayoutDashboard,
   LogOut,
   Mail,
   Users,
@@ -40,12 +39,6 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   };
 
   const mainNavItems = [
-    {
-      title: "Dashboard",
-      url: "/admin/dashboard",
-      icon: LayoutDashboard,
-      description: "Overview and analytics",
-    },
     {
       title: "Contact Forms",
       url: "/admin/dashboard/contact",

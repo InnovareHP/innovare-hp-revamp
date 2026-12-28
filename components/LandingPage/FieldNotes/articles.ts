@@ -12,6 +12,19 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 6,
+    slug: "more-referrals-fewer-admissions-and-what-your-crm-isn-t-telling-you",
+    title: "More Referrals, Fewer Admissions and What Your CRM Isn't Telling You",
+    source: "Brainz Magazine",
+    url: "https://www.brainzmagazine.com/post/more-referrals-fewer-admissions-and-what-your-crm-isn-t-telling-you",
+    description:
+      "Learn why more referrals don't always mean more admissions. Explore where traditional CRMs fall short in healthcare, and why leaders need to see the full journey from referral to admission before trying to fix census.",
+    category: "Healthcare Technology",
+    publishedDate: "2026-12-24",
+    image:
+      "https://static.wixstatic.com/media/194202_b0e2b18ebe3846c6a951f7ad47a585c0~mv2.jpg/v1/fill/w_1024,h_679,al_c/194202_b0e2b18ebe3846c6a951f7ad47a585c0~mv2.jpg",
+  },
+  {
     id: 5,
     slug: "fax-isn-t-dead-it-s-just-bad",
     title: "Fax Isn't Dead, It's Just Bad",

@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, ExternalLink, AlertTriangle } from "lucide-react";
 import type { Article } from "./articles";
+import ShareMenu from "./ShareMenu";
 
 const formatDate = (dateString: string) => {
   return new Date(dateString + "T00:00:00").toLocaleDateString("en-US", {
@@ -39,6 +40,12 @@ const ArticleReader = ({ article }: { article: Article }) => {
             {article.source} &middot; {formatDate(article.publishedDate)}
           </p>
         </div>
+
+        <ShareMenu
+          article={article}
+          compact
+          className="text-white/80 hover:text-white"
+        />
 
         <a
           href={article.url}

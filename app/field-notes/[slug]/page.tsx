@@ -28,6 +28,9 @@ export async function generateMetadata({
   return {
     title: `${article.title} | Innovare HP Field Notes`,
     description: article.description,
+    alternates: {
+      canonical: `${SITE_URL}/field-notes/${article.slug}`,
+    },
     openGraph: {
       title: article.title,
       description: article.description,

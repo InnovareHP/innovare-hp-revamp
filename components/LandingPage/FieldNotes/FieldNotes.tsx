@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Navigation from "../Navigation/Navigation";
 import { articles } from "./articles";
+import ShareMenu from "./ShareMenu";
 
 const categories = [...new Set(articles.map((a) => a.category))];
 
@@ -101,6 +102,11 @@ const FieldNotes = () => (
                         <p className="mt-3 text-sm leading-[1.6] text-ink">
                           {article.description}
                         </p>
+
+                        <ShareMenu
+                          article={article}
+                          className="mt-2 text-brand hover:text-brand-deep"
+                        />
                       </article>
                     ))}
                 </div>
